@@ -1,0 +1,1569 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:64630a6d-f8f3-4d47-85a5-ff512c2959a2",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-08-13T14:47:17Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@12.8.3",
+          "authors": [
+            {
+              "name": "OWASP Foundation"
+            }
+          ],
+          "publisher": "OWASP Foundation",
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "12.8.3",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@12.8.3"
+        },
+        {
+          "type": "application",
+          "author": "anchore",
+          "name": "syft",
+          "version": "1.51.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:generic/secrets-vault@0.1.0",
+      "group": "",
+      "name": "secrets-vault",
+      "version": "0.1.0",
+      "purl": "pkg:generic/secrets-vault@0.1.0"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/zstd@1.5.7?rrev=b68ca8e3de04ba5957761751d1d661f4",
+      "group": "",
+      "name": "zstd",
+      "version": "1.5.7",
+      "purl": "pkg:conan/zstd@1.5.7?rrev=b68ca8e3de04ba5957761751d1d661f4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/zlib@1.3.2?rrev=1cb806da49011867778ffb6ac7190fcb",
+      "group": "",
+      "name": "zlib",
+      "version": "1.3.2",
+      "purl": "pkg:conan/zlib@1.3.2?rrev=1cb806da49011867778ffb6ac7190fcb"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/xz_utils@5.8.3?rrev=a8432fead347c69d8b2737c35f936132",
+      "group": "",
+      "name": "xz_utils",
+      "version": "5.8.3",
+      "purl": "pkg:conan/xz_utils@5.8.3?rrev=a8432fead347c69d8b2737c35f936132"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/sqlite3@3.43.2?rrev=c850734dc9724ee9aa9e5d95efd0b100",
+      "group": "",
+      "name": "sqlite3",
+      "version": "3.43.2",
+      "purl": "pkg:conan/sqlite3@3.43.2?rrev=c850734dc9724ee9aa9e5d95efd0b100"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/pcre2@10.42?rrev=a0b25dffca18f5987304619e9c93fb44",
+      "group": "",
+      "name": "pcre2",
+      "version": "10.42",
+      "purl": "pkg:conan/pcre2@10.42?rrev=a0b25dffca18f5987304619e9c93fb44"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/libsodium@1.0.20?rrev=d2baa92ed999abe295ff63e2ee25b4f3",
+      "group": "",
+      "name": "libsodium",
+      "version": "1.0.20",
+      "purl": "pkg:conan/libsodium@1.0.20?rrev=d2baa92ed999abe295ff63e2ee25b4f3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/libselinux@3.6?rrev=5a78ff6ae5034eeaac8da723361a8ce4",
+      "group": "",
+      "name": "libselinux",
+      "version": "3.6",
+      "purl": "pkg:conan/libselinux@3.6?rrev=5a78ff6ae5034eeaac8da723361a8ce4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/libmount@2.39.2?rrev=64850679fa9d5ead878e5076b0cab2a8",
+      "group": "",
+      "name": "libmount",
+      "version": "2.39.2",
+      "purl": "pkg:conan/libmount@2.39.2?rrev=64850679fa9d5ead878e5076b0cab2a8"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/libgpg-error@1.36?rrev=0aac579bcc722ad8fcfaf2d27620b910",
+      "group": "",
+      "name": "libgpg-error",
+      "version": "1.36",
+      "purl": "pkg:conan/libgpg-error@1.36?rrev=0aac579bcc722ad8fcfaf2d27620b910"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/libgcrypt@1.10.3?rrev=6f316f309fc53a02afe35e163c67c16e",
+      "group": "",
+      "name": "libgcrypt",
+      "version": "1.10.3",
+      "purl": "pkg:conan/libgcrypt@1.10.3?rrev=6f316f309fc53a02afe35e163c67c16e"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/libffi@3.4.8?rrev=a045c00fb26779635e3bed40e80c5254",
+      "group": "",
+      "name": "libffi",
+      "version": "3.4.8",
+      "purl": "pkg:conan/libffi@3.4.8?rrev=a045c00fb26779635e3bed40e80c5254",
+      "tags": [
+        "native"
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/libcap@2.69?rrev=7ef2d60864c2e58e89db957be936dc49",
+      "group": "",
+      "name": "libcap",
+      "version": "2.69",
+      "purl": "pkg:conan/libcap@2.69?rrev=7ef2d60864c2e58e89db957be936dc49"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/glib@2.78.3?rrev=ab1631d8312dedc7e1dd3706e568ed6d",
+      "group": "",
+      "name": "glib",
+      "version": "2.78.3",
+      "purl": "pkg:conan/glib@2.78.3?rrev=ab1631d8312dedc7e1dd3706e568ed6d"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/elfutils@0.190?rrev=ce105950b58f2ec61fb053bb743ff505",
+      "group": "",
+      "name": "elfutils",
+      "version": "0.190",
+      "purl": "pkg:conan/elfutils@0.190?rrev=ce105950b58f2ec61fb053bb743ff505"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/cjson@1.7.18?rrev=613cfcbea228aa09c826cd46c04d2a13",
+      "group": "",
+      "name": "cjson",
+      "version": "1.7.18",
+      "purl": "pkg:conan/cjson@1.7.18?rrev=613cfcbea228aa09c826cd46c04d2a13"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/bzip2@1.0.8?rrev=c470882369c2d95c5c77e970c0c7e321",
+      "group": "",
+      "name": "bzip2",
+      "version": "1.0.8",
+      "purl": "pkg:conan/bzip2@1.0.8?rrev=c470882369c2d95c5c77e970c0c7e321"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/argtable3@3.2.2?rrev=a1f8e0aa94fcb74f7ee3af36b6585079",
+      "group": "",
+      "name": "argtable3",
+      "version": "3.2.2",
+      "purl": "pkg:conan/argtable3@3.2.2?rrev=a1f8e0aa94fcb74f7ee3af36b6585079"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/libsodium",
+      "group": "",
+      "name": "libsodium",
+      "version": "",
+      "purl": "pkg:generic/libsodium",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0,
+          "concludedValue": "Filename /home/kattelma/git/sbom_test/secrets-vault/build/Release/generators/conandeps_legacy.cmake",
+          "methods": [
+            {
+              "technique": "source-code-analysis",
+              "confidence": 0.5,
+              "value": "Filename /home/kattelma/git/sbom_test/secrets-vault/build/Release/generators/conandeps_legacy.cmake"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/libgcrypt",
+      "group": "",
+      "name": "libgcrypt",
+      "version": "",
+      "purl": "pkg:generic/libgcrypt",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0,
+          "concludedValue": "Filename /home/kattelma/git/sbom_test/secrets-vault/build/Release/generators/conandeps_legacy.cmake",
+          "methods": [
+            {
+              "technique": "source-code-analysis",
+              "confidence": 0.5,
+              "value": "Filename /home/kattelma/git/sbom_test/secrets-vault/build/Release/generators/conandeps_legacy.cmake"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/sqlite3",
+      "group": "",
+      "name": "sqlite3",
+      "version": "",
+      "purl": "pkg:generic/sqlite3",
+      "properties": [
+        {
+          "name": "name_with_version",
+          "value": "sqlite-amalgamation-3470000"
+        },
+        {
+          "name": "analyzed_version",
+          "value": "sqlite-amalgamation-3470000"
+        },
+        {
+          "name": "analyzed_source_url",
+          "value": "https://www.sqlite.org/2024/sqlite-amalgamation-3470000.zip"
+        },
+        {
+          "name": "analyzed_source_filename",
+          "value": "sqlite-amalgamation-3470000.zip"
+        },
+        {
+          "name": "analyzed_source_hash",
+          "value": "2842fddbb1cc33f66c7da998a57535f14a6bfee159676a07bb4bf3e59375d93e"
+        },
+        {
+          "name": "PkgProvides",
+          "value": "sqlite3"
+        },
+        {
+          "name": "available_versions",
+          "value": "3.47.0-1|3.46.1-3|3.46.1-2|3.46.1-1|3.46.0-1|3.45.3-1|3.45.2-1|3.45.1-1|3.45.0-1|3.44.2-1|3.44.1-1|3.44.0-1|3.43.2-1|3.43.1-2|3.43.1-1|3.43.0-1|3.42.0-1|3.41.2-2|3.41.2-1|3.41.1-1|3.41.0-1|3.40.0-1|3.39.4-2|3.39.4-1|3.39.3-1|3.38.0-1|3.34.1-1"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0.5,
+          "concludedValue": "Filename /home/kattelma/git/sbom_test/secrets-vault/build/Release/generators/conandeps_legacy.cmake",
+          "methods": [
+            {
+              "technique": "source-code-analysis",
+              "confidence": 0.5,
+              "value": "Filename /home/kattelma/git/sbom_test/secrets-vault/build/Release/generators/conandeps_legacy.cmake"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "sql"
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/cJSON",
+      "group": "",
+      "name": "cJSON",
+      "version": "",
+      "purl": "pkg:generic/cJSON",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0,
+          "concludedValue": "Filename /home/kattelma/git/sbom_test/secrets-vault/build/Release/generators/conandeps_legacy.cmake",
+          "methods": [
+            {
+              "technique": "source-code-analysis",
+              "confidence": 0.5,
+              "value": "Filename /home/kattelma/git/sbom_test/secrets-vault/build/Release/generators/conandeps_legacy.cmake"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/argtable3",
+      "group": "",
+      "name": "argtable3",
+      "version": "",
+      "purl": "pkg:generic/argtable3",
+      "properties": [
+        {
+          "name": "name_with_version",
+          "value": "argtable3-3.2.2.f25c624"
+        },
+        {
+          "name": "analyzed_version",
+          "value": "3.2.2.f25c624"
+        },
+        {
+          "name": "analyzed_source_url",
+          "value": "https://github.com/argtable/argtable3/archive/refs/tags/v3.2.2.f25c624.tar.gz"
+        },
+        {
+          "name": "analyzed_source_filename",
+          "value": "v3.2.2.f25c624.tar.gz"
+        },
+        {
+          "name": "analyzed_source_hash",
+          "value": "a5c66d819fa0be0435f37ed2fb3f23e371091722ff74219de97b65f6b9914e51"
+        },
+        {
+          "name": "PkgProvides",
+          "value": "argtable3"
+        },
+        {
+          "name": "available_versions",
+          "value": "3.2.2-1"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0.5,
+          "concludedValue": "Filename /home/kattelma/git/sbom_test/secrets-vault/build/Release/generators/conandeps_legacy.cmake",
+          "methods": [
+            {
+              "technique": "source-code-analysis",
+              "confidence": 0.5,
+              "value": "Filename /home/kattelma/git/sbom_test/secrets-vault/build/Release/generators/conandeps_legacy.cmake"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/glib",
+      "group": "",
+      "name": "glib",
+      "version": "",
+      "purl": "pkg:generic/glib",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0,
+          "concludedValue": "Filename /home/kattelma/git/sbom_test/secrets-vault/build/Release/generators/conandeps_legacy.cmake",
+          "methods": [
+            {
+              "technique": "source-code-analysis",
+              "confidence": 0.5,
+              "value": "Filename /home/kattelma/git/sbom_test/secrets-vault/build/Release/generators/conandeps_legacy.cmake"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/secrets-vault@0.1.0",
+      "group": "",
+      "name": "secrets-vault",
+      "version": "0.1.0",
+      "purl": "pkg:generic/secrets-vault@0.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/libc6-dev-arm64-cross@2.39-0ubuntu8cross1#/var/lib/dpkg",
+      "publisher": "Ubuntu Developers \u003Cubuntu-devel-discuss@lists.ubuntu.com\u003E",
+      "group": "",
+      "name": "libc6-dev-arm64-cross",
+      "version": "2.39-0ubuntu8cross1",
+      "description": "libdevel",
+      "purl": "pkg:deb/libc6-dev-arm64-cross@2.39-0ubuntu8cross1#/var/lib/dpkg",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0.8,
+          "concludedValue": "PkgProvides stdio.h",
+          "methods": [
+            {
+              "technique": "filename",
+              "confidence": 0.8,
+              "value": "PkgProvides stdio.h"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/libc6-dev-powerpc-cross@2.39-0ubuntu8cross1#/var/lib/dpkg",
+      "publisher": "Ubuntu Developers \u003Cubuntu-devel-discuss@lists.ubuntu.com\u003E",
+      "group": "",
+      "name": "libc6-dev-powerpc-cross",
+      "version": "2.39-0ubuntu8cross1",
+      "description": "libdevel",
+      "purl": "pkg:deb/libc6-dev-powerpc-cross@2.39-0ubuntu8cross1#/var/lib/dpkg",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0.8,
+          "concludedValue": "PkgProvides stdlib.h",
+          "methods": [
+            {
+              "technique": "filename",
+              "confidence": 0.8,
+              "value": "PkgProvides stdlib.h"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/libc6-dev@2.39-0ubuntu8.7#/var/lib/dpkg",
+      "publisher": "Ubuntu Developers \u003Cubuntu-devel-discuss@lists.ubuntu.com\u003E",
+      "group": "",
+      "name": "libc6-dev",
+      "version": "2.39-0ubuntu8.7",
+      "description": "libdevel",
+      "purl": "pkg:deb/libc6-dev@2.39-0ubuntu8.7#/var/lib/dpkg",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0.8,
+          "concludedValue": "PkgProvides stdint.h",
+          "methods": [
+            {
+              "technique": "filename",
+              "confidence": 0.8,
+              "value": "PkgProvides stdint.h"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/libclang-common-17-dev@1:17.0.6-9ubuntu1#/var/lib/dpkg",
+      "publisher": "Ubuntu Developers \u003Cubuntu-devel-discuss@lists.ubuntu.com\u003E",
+      "group": "",
+      "name": "libclang-common-17-dev",
+      "version": "1:17.0.6-9ubuntu1",
+      "description": "libdevel",
+      "purl": "pkg:deb/libclang-common-17-dev@1:17.0.6-9ubuntu1#/var/lib/dpkg",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0.8,
+          "concludedValue": "PkgProvides stddef.h",
+          "methods": [
+            {
+              "technique": "filename",
+              "confidence": 0.8,
+              "value": "PkgProvides stddef.h"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/libgcc-13-dev-powerpc-cross@13.3.0-6ubuntu2~24.04.1cross1#/var/lib/dpkg",
+      "publisher": "Ubuntu Core developers \u003Cubuntu-devel-discuss@lists.ubuntu.com\u003E",
+      "group": "",
+      "name": "libgcc-13-dev-powerpc-cross",
+      "version": "13.3.0-6ubuntu2~24.04.1cross1",
+      "description": "libdevel",
+      "purl": "pkg:deb/libgcc-13-dev-powerpc-cross@13.3.0-6ubuntu2~24.04.1cross1#/var/lib/dpkg",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0.8,
+          "concludedValue": "PkgProvides stdbool.h",
+          "methods": [
+            {
+              "technique": "filename",
+              "confidence": 0.8,
+              "value": "PkgProvides stdbool.h"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/libgcc-13-dev@13.3.0-6ubuntu2~24.04.1#/var/lib/dpkg",
+      "publisher": "Ubuntu Core developers \u003Cubuntu-devel-discuss@lists.ubuntu.com\u003E",
+      "group": "",
+      "name": "libgcc-13-dev",
+      "version": "13.3.0-6ubuntu2~24.04.1",
+      "description": "libdevel",
+      "purl": "pkg:deb/libgcc-13-dev@13.3.0-6ubuntu2~24.04.1#/var/lib/dpkg",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0.8,
+          "concludedValue": "PkgProvides stdarg.h",
+          "methods": [
+            {
+              "technique": "filename",
+              "confidence": 0.8,
+              "value": "PkgProvides stdarg.h"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/libharfbuzz-dev@8.3.0-2build2#/var/lib/dpkg",
+      "publisher": "Ubuntu Developers \u003Cubuntu-devel-discuss@lists.ubuntu.com\u003E",
+      "group": "",
+      "name": "libharfbuzz-dev",
+      "version": "8.3.0-2build2",
+      "description": "libdevel",
+      "purl": "pkg:deb/libharfbuzz-dev@8.3.0-2build2#/var/lib/dpkg",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0.8,
+          "concludedValue": "PkgProvides glib.h",
+          "methods": [
+            {
+              "technique": "filename",
+              "confidence": 0.8,
+              "value": "PkgProvides glib.h"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/libsqlite3-dev@3.45.1-1ubuntu2.7#/var/lib/dpkg",
+      "publisher": "Ubuntu Developers \u003Cubuntu-devel-discuss@lists.ubuntu.com\u003E",
+      "group": "",
+      "name": "libsqlite3-dev",
+      "version": "3.45.1-1ubuntu2.7",
+      "description": "libdevel",
+      "purl": "pkg:deb/libsqlite3-dev@3.45.1-1ubuntu2.7#/var/lib/dpkg",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0.8,
+          "concludedValue": "PkgProvides sqlite3.h",
+          "methods": [
+            {
+              "technique": "filename",
+              "confidence": 0.8,
+              "value": "PkgProvides sqlite3.h"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/linux-libc-dev@6.8.0-136.136#/var/lib/dpkg",
+      "publisher": "Ubuntu Kernel Team \u003Ckernel-team@lists.ubuntu.com\u003E",
+      "group": "",
+      "name": "linux-libc-dev",
+      "version": "6.8.0-136.136",
+      "description": "devel",
+      "purl": "pkg:deb/linux-libc-dev@6.8.0-136.136#/var/lib/dpkg",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0.8,
+          "concludedValue": "PkgProvides unistd.h",
+          "methods": [
+            {
+              "technique": "filename",
+              "confidence": 0.8,
+              "value": "PkgProvides unistd.h"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/argtable3#argtable3.h",
+      "group": "",
+      "name": "argtable3",
+      "version": "",
+      "purl": "pkg:generic/argtable3#argtable3.h",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0,
+          "concludedValue": "Filename argtable3.h",
+          "methods": [
+            {
+              "technique": "source-code-analysis",
+              "confidence": 0,
+              "value": "Filename argtable3.h"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/cjson/cJSON#cjson/cJSON.h",
+      "group": "cjson",
+      "name": "cJSON",
+      "version": "",
+      "purl": "pkg:generic/cjson/cJSON#cjson/cJSON.h",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0,
+          "concludedValue": "Filename cjson/cJSON.h",
+          "methods": [
+            {
+              "technique": "source-code-analysis",
+              "confidence": 0,
+              "value": "Filename cjson/cJSON.h"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/cli#src/cli.h",
+      "group": "",
+      "name": "cli",
+      "version": "",
+      "purl": "pkg:generic/cli#src/cli.h",
+      "properties": [
+        {
+          "name": "ImportedSymbols",
+          "value": "cli_run"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0,
+          "concludedValue": "Filename src/cli.h",
+          "methods": [
+            {
+              "technique": "source-code-analysis",
+              "confidence": 0,
+              "value": "Filename src/cli.h"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/config#src/config.c",
+      "group": "",
+      "name": "config",
+      "version": "",
+      "purl": "pkg:generic/config#src/config.c",
+      "properties": [
+        {
+          "name": "ImportedSymbols",
+          "value": "config_default|config_load|config_save"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0,
+          "concludedValue": "Filename src/config.c",
+          "methods": [
+            {
+              "technique": "source-code-analysis",
+              "confidence": 0,
+              "value": "Filename src/config.c"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/crypto#src/crypto.h",
+      "group": "",
+      "name": "crypto",
+      "version": "",
+      "purl": "pkg:generic/crypto#src/crypto.h",
+      "properties": [
+        {
+          "name": "ImportedSymbols",
+          "value": "crypto_decrypt|crypto_derive_key|crypto_encrypt|crypto_generate_salt|crypto_init|crypto_shutdown|crypto_sign_vault|crypto_verify_vault"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0,
+          "concludedValue": "Filename src/crypto.h",
+          "methods": [
+            {
+              "technique": "source-code-analysis",
+              "confidence": 0,
+              "value": "Filename src/crypto.h"
+            }
+          ]
+        }
+      },
+      "tags": [
+        "crypto",
+        "decrypt",
+        "encrypt"
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/gcrypt#gcrypt.h",
+      "group": "",
+      "name": "gcrypt",
+      "version": "",
+      "purl": "pkg:generic/gcrypt#gcrypt.h",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0,
+          "concludedValue": "Filename gcrypt.h",
+          "methods": [
+            {
+              "technique": "source-code-analysis",
+              "confidence": 0,
+              "value": "Filename gcrypt.h"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/main#src/main.c",
+      "group": "",
+      "name": "main",
+      "version": "",
+      "purl": "pkg:generic/main#src/main.c",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0,
+          "concludedValue": "Filename src/main.c",
+          "methods": [
+            {
+              "technique": "source-code-analysis",
+              "confidence": 0,
+              "value": "Filename src/main.c"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/sodium#sodium.h",
+      "group": "",
+      "name": "sodium",
+      "version": "",
+      "purl": "pkg:generic/sodium#sodium.h",
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0,
+          "concludedValue": "Filename sodium.h",
+          "methods": [
+            {
+              "technique": "source-code-analysis",
+              "confidence": 0,
+              "value": "Filename sodium.h"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/storage#src/storage.c",
+      "group": "",
+      "name": "storage",
+      "version": "",
+      "purl": "pkg:generic/storage#src/storage.c",
+      "properties": [
+        {
+          "name": "ImportedSymbols",
+          "value": "exec_simple|storage_close|storage_delete|storage_get|storage_get_meta|storage_init_schema|storage_list|storage_open|storage_put|storage_put_meta"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0,
+          "concludedValue": "Filename src/storage.c",
+          "methods": [
+            {
+              "technique": "source-code-analysis",
+              "confidence": 0,
+              "value": "Filename src/storage.c"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/sync#src/sync.h",
+      "group": "",
+      "name": "sync",
+      "version": "",
+      "purl": "pkg:generic/sync#src/sync.h",
+      "properties": [
+        {
+          "name": "ImportedSymbols",
+          "value": "sync_close|sync_init|sync_pull|sync_push|sync_status"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0,
+          "concludedValue": "Filename src/sync.h",
+          "methods": [
+            {
+              "technique": "source-code-analysis",
+              "confidence": 0,
+              "value": "Filename src/sync.h"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/utils#src/utils.c",
+      "group": "",
+      "name": "utils",
+      "version": "",
+      "purl": "pkg:generic/utils#src/utils.c",
+      "properties": [
+        {
+          "name": "ImportedSymbols",
+          "value": "log_msg|log_set_level|utils_free_strv|utils_get_home_dir|utils_hex_decode|utils_hex_encode|utils_join_path|utils_split_lines|utils_strdup|utils_strndup"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0,
+          "concludedValue": "Filename src/utils.c",
+          "methods": [
+            {
+              "technique": "source-code-analysis",
+              "confidence": 0,
+              "value": "Filename src/utils.c"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/vault#include/vault.h",
+      "group": "",
+      "name": "vault",
+      "version": "",
+      "purl": "pkg:generic/vault#include/vault.h",
+      "properties": [
+        {
+          "name": "ImportedSymbols",
+          "value": "vault_add_secret|vault_close|vault_delete_secret|vault_get_secret|vault_init|vault_list_secrets|vault_open|vault_status_str|vault_sync_status"
+        }
+      ],
+      "evidence": {
+        "identity": {
+          "field": "purl",
+          "confidence": 0,
+          "concludedValue": "Filename include/vault.h",
+          "methods": [
+            {
+              "technique": "source-code-analysis",
+              "confidence": 0,
+              "value": "Filename include/vault.h"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "application",
+      "bom-ref": "pkg:generic/secrets-vault@0.1.0",
+      "group": "",
+      "name": "secrets-vault",
+      "version": "0.1.0",
+      "purl": "pkg:generic/secrets-vault@0.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/argtable3@3.2.2?package-id=18e28a0f6d791886",
+      "name": "argtable3",
+      "version": "3.2.2",
+      "cpe": "cpe:2.3:a:argtable3:argtable3:3.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:conan/argtable3@3.2.2",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "conan-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "c\u002B\u002B"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "conan"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "c-conan-lock-v2-entry"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/conan.lock"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/bzip2@1.0.8?package-id=42813c3a93fc98e5",
+      "name": "bzip2",
+      "version": "1.0.8",
+      "cpe": "cpe:2.3:a:bzip2:bzip2:1.0.8:*:*:*:*:*:*:*",
+      "purl": "pkg:conan/bzip2@1.0.8",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "conan-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "c\u002B\u002B"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "conan"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "c-conan-lock-v2-entry"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/conan.lock"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/cjson@1.7.18?package-id=1cea8fb56df7c820",
+      "name": "cjson",
+      "version": "1.7.18",
+      "cpe": "cpe:2.3:a:cjson:cjson:1.7.18:*:*:*:*:*:*:*",
+      "purl": "pkg:conan/cjson@1.7.18",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "conan-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "c\u002B\u002B"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "conan"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "c-conan-lock-v2-entry"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/conan.lock"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/elfutils@0.190?package-id=d778489bd2aa2b6e",
+      "name": "elfutils",
+      "version": "0.190",
+      "cpe": "cpe:2.3:a:elfutils:elfutils:0.190:*:*:*:*:*:*:*",
+      "purl": "pkg:conan/elfutils@0.190",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "conan-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "c\u002B\u002B"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "conan"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "c-conan-lock-v2-entry"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/conan.lock"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/glib@2.78.3?package-id=d1f9a9749a6e9e4d",
+      "name": "glib",
+      "version": "2.78.3",
+      "cpe": "cpe:2.3:a:glib:glib:2.78.3:*:*:*:*:*:*:*",
+      "purl": "pkg:conan/glib@2.78.3",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "conan-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "c\u002B\u002B"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "conan"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "c-conan-lock-v2-entry"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/conan.lock"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/libcap@2.69?package-id=dac5953ffafcf75c",
+      "name": "libcap",
+      "version": "2.69",
+      "cpe": "cpe:2.3:a:libcap:libcap:2.69:*:*:*:*:*:*:*",
+      "purl": "pkg:conan/libcap@2.69",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "conan-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "c\u002B\u002B"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "conan"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "c-conan-lock-v2-entry"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/conan.lock"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/libffi@3.4.8?package-id=bee9b236047b5c20",
+      "name": "libffi",
+      "version": "3.4.8",
+      "cpe": "cpe:2.3:a:libffi:libffi:3.4.8:*:*:*:*:*:*:*",
+      "purl": "pkg:conan/libffi@3.4.8",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "conan-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "c\u002B\u002B"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "conan"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "c-conan-lock-v2-entry"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/conan.lock"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/libgcrypt@1.10.3?package-id=e2e3b72f5b559e39",
+      "name": "libgcrypt",
+      "version": "1.10.3",
+      "cpe": "cpe:2.3:a:libgcrypt:libgcrypt:1.10.3:*:*:*:*:*:*:*",
+      "purl": "pkg:conan/libgcrypt@1.10.3",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "conan-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "c\u002B\u002B"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "conan"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "c-conan-lock-v2-entry"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/conan.lock"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/libgpg-error@1.36?package-id=e9b6dc341d30eb62",
+      "name": "libgpg-error",
+      "version": "1.36",
+      "cpe": "cpe:2.3:a:libgpg-error:libgpg-error:1.36:*:*:*:*:*:*:*",
+      "purl": "pkg:conan/libgpg-error@1.36",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "conan-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "c\u002B\u002B"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "conan"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "c-conan-lock-v2-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:libgpg-error:libgpg_error:1.36:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:libgpg_error:libgpg-error:1.36:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:libgpg_error:libgpg_error:1.36:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:libgpg:libgpg-error:1.36:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:libgpg:libgpg_error:1.36:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/conan.lock"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/libmount@2.39.2?package-id=e2555caa9ba64236",
+      "name": "libmount",
+      "version": "2.39.2",
+      "cpe": "cpe:2.3:a:libmount:libmount:2.39.2:*:*:*:*:*:*:*",
+      "purl": "pkg:conan/libmount@2.39.2",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "conan-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "c\u002B\u002B"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "conan"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "c-conan-lock-v2-entry"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/conan.lock"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/libselinux@3.6?package-id=acb81f8cb1524030",
+      "name": "libselinux",
+      "version": "3.6",
+      "cpe": "cpe:2.3:a:libselinux:libselinux:3.6:*:*:*:*:*:*:*",
+      "purl": "pkg:conan/libselinux@3.6",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "conan-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "c\u002B\u002B"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "conan"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "c-conan-lock-v2-entry"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/conan.lock"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/libsodium@1.0.20?package-id=80073a518cf52cb3",
+      "name": "libsodium",
+      "version": "1.0.20",
+      "cpe": "cpe:2.3:a:libsodium:libsodium:1.0.20:*:*:*:*:*:*:*",
+      "purl": "pkg:conan/libsodium@1.0.20",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "conan-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "c\u002B\u002B"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "conan"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "c-conan-lock-v2-entry"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/conan.lock"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/pcre2@10.42?package-id=43e3843e32ffe0fc",
+      "name": "pcre2",
+      "version": "10.42",
+      "cpe": "cpe:2.3:a:pcre2:pcre2:10.42:*:*:*:*:*:*:*",
+      "purl": "pkg:conan/pcre2@10.42",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "conan-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "c\u002B\u002B"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "conan"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "c-conan-lock-v2-entry"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/conan.lock"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/sqlite3@3.43.2?package-id=736b41e5f6c9605c",
+      "name": "sqlite3",
+      "version": "3.43.2",
+      "cpe": "cpe:2.3:a:sqlite3:sqlite3:3.43.2:*:*:*:*:*:*:*",
+      "purl": "pkg:conan/sqlite3@3.43.2",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "conan-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "c\u002B\u002B"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "conan"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "c-conan-lock-v2-entry"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/conan.lock"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/xz_utils@5.8.3?package-id=723a7ca294bb5e6a",
+      "name": "xz_utils",
+      "version": "5.8.3",
+      "cpe": "cpe:2.3:a:xz-utils:xz-utils:5.8.3:*:*:*:*:*:*:*",
+      "purl": "pkg:conan/xz_utils@5.8.3",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "conan-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "c\u002B\u002B"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "conan"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "c-conan-lock-v2-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:xz-utils:xz_utils:5.8.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:xz_utils:xz-utils:5.8.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:xz_utils:xz_utils:5.8.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:xz:xz-utils:5.8.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:xz:xz_utils:5.8.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/conan.lock"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/zlib@1.3.2?package-id=ed25d227646808e2",
+      "name": "zlib",
+      "version": "1.3.2",
+      "cpe": "cpe:2.3:a:zlib:zlib:1.3.2:*:*:*:*:*:*:*",
+      "purl": "pkg:conan/zlib@1.3.2",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "conan-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "c\u002B\u002B"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "conan"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "c-conan-lock-v2-entry"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/conan.lock"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:conan/zstd@1.5.7?package-id=60a3f7f44f44b59f",
+      "name": "zstd",
+      "version": "1.5.7",
+      "cpe": "cpe:2.3:a:zstd:zstd:1.5.7:*:*:*:*:*:*:*",
+      "purl": "pkg:conan/zstd@1.5.7",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "conan-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "c\u002B\u002B"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "conan"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "c-conan-lock-v2-entry"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/conan.lock"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "b653b33118b314f7",
+      "name": "/home/kattelma/git/sbom_test/secrets-vault/conan.lock",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "9dd10d7498c6a414d890a3c19a18d1298aecdcce"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "fe8e157e8cd1927c2c0a1928d8bae05b4f080d3f1594cca6fbe65b530b7fd751"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "af63bd4c8601b7f1",
+      "name": "."
+    }
+  ],
+  "services": [],
+  "dependencies": [
+    {
+      "ref": "pkg:generic/secrets-vault@0.1.0",
+      "dependsOn": [
+        "pkg:deb/libc6-dev-arm64-cross@2.39-0ubuntu8cross1#/var/lib/dpkg",
+        "pkg:deb/libc6-dev-powerpc-cross@2.39-0ubuntu8cross1#/var/lib/dpkg",
+        "pkg:deb/libc6-dev@2.39-0ubuntu8.7#/var/lib/dpkg",
+        "pkg:deb/libclang-common-17-dev@1:17.0.6-9ubuntu1#/var/lib/dpkg",
+        "pkg:deb/libgcc-13-dev-powerpc-cross@13.3.0-6ubuntu2~24.04.1cross1#/var/lib/dpkg",
+        "pkg:deb/libgcc-13-dev@13.3.0-6ubuntu2~24.04.1#/var/lib/dpkg",
+        "pkg:deb/libharfbuzz-dev@8.3.0-2build2#/var/lib/dpkg",
+        "pkg:deb/libsqlite3-dev@3.45.1-1ubuntu2.7#/var/lib/dpkg",
+        "pkg:deb/linux-libc-dev@6.8.0-136.136#/var/lib/dpkg",
+        "pkg:generic/argtable3#argtable3.h",
+        "pkg:generic/cjson/cJSON#cjson/cJSON.h",
+        "pkg:generic/cli#src/cli.h",
+        "pkg:generic/config#src/config.c",
+        "pkg:generic/crypto#src/crypto.h",
+        "pkg:generic/gcrypt#gcrypt.h",
+        "pkg:generic/main#src/main.c",
+        "pkg:generic/sodium#sodium.h",
+        "pkg:generic/storage#src/storage.c",
+        "pkg:generic/sync#src/sync.h",
+        "pkg:generic/utils#src/utils.c",
+        "pkg:generic/vault#include/vault.h"
+      ]
+    }
+  ],
+  "annotations": [
+    {
+      "bom-ref": "metadata-annotations",
+      "subjects": [
+        "pkg:generic/secrets-vault@0.1.0"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@12.8.3",
+          "authors": [
+            {
+              "name": "OWASP Foundation"
+            }
+          ],
+          "publisher": "OWASP Foundation",
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "12.8.3",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@12.8.3"
+        }
+      },
+      "timestamp": "2026-08-13T14:46:28Z",
+      "text": "This Software Bill-of-Materials (SBOM) document was created on Thursday, August 13, 2026 with cdxgen. The data was captured during the build lifecycle phase. The document describes an application named \u0027secrets-vault\u0027 with version \u00270.1.0\u0027. 3 package type(s) and 1 purl namespaces are described in the document under components."
+    },
+    {
+      "bom-ref": "metadata-annotations",
+      "subjects": [
+        "urn:uuid:e03453f0-d9bc-4d26-beb4-ee4006a1c122"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@12.8.3",
+          "authors": [
+            {
+              "name": "OWASP Foundation"
+            }
+          ],
+          "publisher": "OWASP Foundation",
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "12.8.3",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@12.8.3"
+        }
+      },
+      "timestamp": "2026-08-13T14:46:49Z",
+      "text": "This Software Bill-of-Materials (SBOM) document was created on Thursday, August 13, 2026 with cdxgen. The data was captured during the build lifecycle phase."
+    }
+  ]
+}
