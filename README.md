@@ -61,6 +61,16 @@ cd build/Release && ctest && cd ..
 cmake --install build/Release --prefix ./_install
 ```
 
+### Clean
+
+```bash
+# Clean build artifacts (keep CMake configuration)
+cmake --build build/Release --target clean
+
+# Full clean — removes everything, requires re-running conan install + cmake configure
+rm -rf build/ _install/ CMakeUserPresets.json
+```
+
 ## Usage
 
 ```bash
