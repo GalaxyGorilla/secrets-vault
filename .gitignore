@@ -1,0 +1,26 @@
+# Build output
+build/
+_install/
+
+# Conan
+CMakeUserPresets.json
+
+# SBOM generated files
+sbom/bom-conan.json
+sbom/bom-cdxgen.json
+sbom/bom-syft.json
+sbom/merged-bom.json
+sbom/vuln-report.json
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Compiled objects
+*.o
+*.a
+*.so
